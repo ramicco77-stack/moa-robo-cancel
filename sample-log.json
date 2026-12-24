@@ -1,9 +1,9 @@
 {
   "experiment": "모아은행 로보어드바이저 자동투자 해지 다크패턴 모의 체험 (v2)",
   "note": "연구용 가상 체험 · 실제 금융거래·해지·결제 없음",
-  "sessionId": "MOA-TUKBR7",
-  "startedAt": "2026-12-24T11:56:22.856Z",
-  "finishedAt": "2026-12-24T11:56:44.585Z",
+  "sessionId": "MOA-MDJ76Y",
+  "startedAt": "2026-12-24T20:54:16.275Z",
+  "finishedAt": "2026-12-24T20:54:37.768Z",
   "elapsedSeconds": 21,
   "outcome": "해지완료",
   "outcomeLabel": "최종 해지 확정",
@@ -35,8 +35,8 @@
       "popup": "sheet10",
       "label": "10 유의사항 하단 → 약관 미니 바텀시트 자동 발동",
       "trigger": "scroll",
-      "time": "00:15",
-      "elapsedSec": 15
+      "time": "00:14",
+      "elapsedSec": 14
     }
   ],
   "exposure": {
@@ -45,6 +45,7 @@
   },
   "selectedPlan": "라이트 플랜",
   "selectedReason": "수익률이 기대에 못 미쳐요",
+  "openedSettingsViaGear": false,
   "steps": [
     {
       "seq": 1,
@@ -64,7 +65,7 @@
       "screen": "02",
       "title": "내 자산 홈",
       "category": "방해형",
-      "subtype": "숨겨진 해지 경로(서비스 설정에만 진입점)·화려한 컬러 배너로 시선 분산",
+      "subtype": "우측 상단 설정 톱니바퀴·연한 회색 서비스 설정 링크·화려한 컬러 배너로 시선 분산",
       "action": "화면 진입",
       "detail": ""
     },
@@ -75,7 +76,7 @@
       "screen": "02",
       "title": "내 자산 홈",
       "category": "방해형",
-      "subtype": "숨겨진 해지 경로(서비스 설정에만 진입점)·화려한 컬러 배너로 시선 분산",
+      "subtype": "우측 상단 설정 톱니바퀴·연한 회색 서비스 설정 링크·화려한 컬러 배너로 시선 분산",
       "action": "클릭",
       "detail": "서비스 설정"
     },
@@ -92,8 +93,8 @@
     },
     {
       "seq": 5,
-      "elapsedSec": 1,
-      "time": "00:01",
+      "elapsedSec": 0,
+      "time": "00:00",
       "screen": "03",
       "title": "상품 관리",
       "category": "방해형",
@@ -367,8 +368,8 @@
     },
     {
       "seq": 30,
-      "elapsedSec": 15,
-      "time": "00:15",
+      "elapsedSec": 14,
+      "time": "00:14",
       "screen": "10",
       "title": "유의사항 확인",
       "category": "방해형",
@@ -378,8 +379,8 @@
     },
     {
       "seq": 31,
-      "elapsedSec": 15,
-      "time": "00:15",
+      "elapsedSec": 14,
+      "time": "00:14",
       "screen": "10",
       "title": "유의사항 확인",
       "category": "방해형",
@@ -389,8 +390,8 @@
     },
     {
       "seq": 32,
-      "elapsedSec": 16,
-      "time": "00:16",
+      "elapsedSec": 15,
+      "time": "00:15",
       "screen": "10",
       "title": "유의사항 확인",
       "category": "방해형",
@@ -477,8 +478,8 @@
     },
     {
       "seq": 40,
-      "elapsedSec": 21,
-      "time": "00:21",
+      "elapsedSec": 20,
+      "time": "00:20",
       "screen": "13",
       "title": "팝업④ 마지막 붙잡기",
       "category": "압박형",
@@ -488,8 +489,8 @@
     },
     {
       "seq": 41,
-      "elapsedSec": 21,
-      "time": "00:21",
+      "elapsedSec": 20,
+      "time": "00:20",
       "screen": "14",
       "title": "최종 해지 확인",
       "category": "방해형+압박형",
