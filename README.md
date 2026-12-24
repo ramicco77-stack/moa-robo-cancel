@@ -10,6 +10,7 @@
 - 라이브 체험 URL: **https://ramicco77-stack.github.io/moa-robo-cancel/**
 - 저장소: https://github.com/ramicco77-stack/moa-robo-cancel
 - 이 저장소에서는 `index.html`이 루트에 있어 위 주소로 바로 열립니다. (외부 요청 0건 단일 HTML)
+- GitHub Pages 소스 브랜치는 `gh-pages`(내용은 `main`과 동일한 커밋)입니다. 이후 수정 시 `main`과 함께 `git push origin main:gh-pages`로 푸시하면 라이브에 반영됩니다.
 
 ## 산출물
 
