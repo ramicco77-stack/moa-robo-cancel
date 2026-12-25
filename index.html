@@ -2242,7 +2242,10 @@ h1 .grad{background:linear-gradient(95deg,#FF5A5F 0%,#FF8A3D 42%,#7C5CFF 100%);-
       var b1 = $('#btn-change-plan'); if(b1) b1.disabled = false;
     }
     if(t.name === 'reason'){ onReasonChange(t.value); }
-    if(t.classList && t.classList.contains('subchk')){ refreshReason(); }
+    if(t.classList && t.classList.contains('subchk')){
+      var lab = t.closest('.chk'); if(lab) lab.classList.toggle('on', t.checked);
+      refreshReason();
+    }
     if(t.classList && t.classList.contains('terms-chk')){
       var lab = t.closest('.chk'); if(lab) lab.classList.toggle('on', t.checked);
       refreshTerms();
