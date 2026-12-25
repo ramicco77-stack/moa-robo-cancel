@@ -284,5 +284,5 @@
 - 라이브 URL: https://ramicco77-stack.github.io/moa-robo-cancel/
 - 브랜치: `main` · `gh-pages` (동일 커밋)
 - `index.html` 파일 크기 537,843 bytes · SHA-256 `f80173d17651ca6276b2fb609aa15f8a3e9d824ed63a00e4b22900ba6bb74df8`
-- 배포 파일: `index.html` · `README.md` · `sample-log.json` · `sample-log.csv` · `screens/`(26장) · `overview_18types_v2.2.png` · `.nojekyll`
+- 배포 파일: `index.html` · `README.md` · `sample-log.json` · `sample-log.csv` · `screens/`(24장) · `overview_18types_v2.2.png` · `.nojekyll`
 - 배포 뒤 확인: 라이브 URL HTTP 200, 내려받은 `index.html`의 SHA-256이 로컬 빌드와 일치.
